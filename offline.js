@@ -1,0 +1,29 @@
+﻿{
+	"version": 1765783855,
+	"fileList": [
+		"data.js",
+		"c2runtime.js",
+		"jquery-3.4.1.min.js",
+		"offlineClient.js",
+		"images/background-sheet0.png",
+		"images/sprite-sheet0.png",
+		"images/background1-sheet0.png",
+		"images/flappy-sheet0.png",
+		"images/solid-sheet0.png",
+		"images/pipa1-sheet0.png",
+		"images/pipa2-sheet0.png",
+		"images/triggerscore-sheet0.png",
+		"images/gameover-sheet0.png",
+		"images/gameoverr-sheet0.png",
+		"images/heart2-sheet0.png",
+		"media/game-over-arcade-6435.ogg",
+		"media/retro-coin-3-236679.ogg",
+		"media/young-man-being-hurt-95628.ogg",
+		"icon-16.png",
+		"icon-32.png",
+		"icon-114.png",
+		"icon-128.png",
+		"icon-256.png",
+		"loading-logo.png"
+	]
+}
